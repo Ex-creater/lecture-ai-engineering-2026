@@ -4,7 +4,7 @@
 
 - STEP 1 のツールの名前：glossary_search_glossary
 - STEP 2 の [tool call]：glossary_search_glossary({'query': '3レベル'})
-- STEP 3 の [tool call]：fetch_fetch({'url': 'https://modelcontextprotocol.io/'})
+- STEP 3 の [tool call]：fetch_fetch`({'url': 'https://modelcontextprotocol.io/'})`
 - STEP 4 の [tool call]：
   - aws_aws___search_documentation({'search_phrase': 'Amazon S3 バージョニング 概要', 'topics': ['general']})
   - aws_aws___search_documentation({'search_phrase': 'Using versioning in S3 buckets', 'topics': ['general']})
