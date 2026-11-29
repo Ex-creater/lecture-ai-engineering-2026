@@ -4,7 +4,7 @@
 
 - STEP 1 のツールの名前：glossary_search_glossary
 - STEP 2 の [tool call]：glossary_search_glossary({'query': '3レベル'})
-- STEP 3 の [tool call]：fetch_fetch({'url': 'https://modelcontextprotocol.io/'})
+- STEP 3 の [tool call]：`fetch_fetch({'url': 'https://modelcontextprotocol.io/'})`
 - STEP 4 の [tool call]：
   - aws_aws___search_documentation({'search_phrase': 'Amazon S3 バージョニング 概要', 'topics': ['general']})
   - aws_aws___search_documentation({'search_phrase': 'Using versioning in S3 buckets', 'topics': ['general']})
@@ -30,4 +30,4 @@
 
 - 気づき・疑問：演習とCodexは、手元のプロセスをcommandとargsで起動し、外部のサーバーにはurlで接続する点が共通している。一方、JSONとTOMLで書き方が異なり、定義名もmcpServersとmcp_serversで異なる。設定を移すときは、書式と有効範囲の両方を確認する必要がある。
 - セキュリティ上の考察：MCPサーバーに接続するときは、接続先だけでなく、ツールが資料の読み取りやファイルの変更など、どの操作を行えるかを確認する。
-- 確認範囲：公式文書と演習設定を比較した。MCPの追加登録、接続、ツール呼び出しは実施していない。
+- 確認範囲：OpenAI公式文書と演習設定を比較した。演習ではMCPサーバーへの接続とツール呼び出しを実行した。<br>Codexの設定については、新たなサーバーの登録や接続を実施していない。
